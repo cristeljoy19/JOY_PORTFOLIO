@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cristel Joy Batobalonos | BSIT Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        neon: '#00f2ff',
+                        cyber: '#7000ff'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { font-family: 'Inter', sans-serif; transition: background-color 0.5s, color 0.5s; line-height: 1.8; }
+        h1, h2, h3, h4 { font-family: 'Syncopate', sans-serif; text-transform: uppercase; letter-spacing: 0.15em; }
+
+        .dark body { background-color: #050505; color: #ffffff; }
+        body { background-color: #f8fafc; color: #0f172a; }
+
+        /* 1000x900 Profile Image Box */
+        .profile-container {
+            width: 100%;
+            max-width: 480px; 
+            aspect-ratio: 1000 / 900;
+            overflow: hidden;
+            border-radius: 2rem;
+            position: relative;
+        }
+        .profile-container img { width: 100%; height: 100%; object-fit: cover; }
+
+        /* Hero Background */
+        .hero-bg {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.4), rgba(0,0,0,0.9)), url('pr.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Quote Box Styling */
+        .quote-box::after {
+            content: '”';
+            position: absolute;
+            bottom: -50px;
+            right: 0;
+            font-size: 140px;
+            opacity: 0.05;
+            font-family: serif;
+        }
+
+        /* Input Styling for Message Me */
+        .contact-input {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 1.25rem;
+            border-radius: 1rem;
+            outline: none;
+            transition: all 0.3s ease;
+        }
+        .contact-input:focus {
+            border-color: #00f2ff;
+            background: rgba(255, 255, 255, 0.08);
+            box-shadow: 0 0 15px rgba(0, 242, 255, 0.1);
+        }
+
+        #live-clock {
+            font-family: 'Syncopate', sans-serif;
+            font-size: 10px;
+            letter-spacing: 0.2em;
+            color: #00f2ff;
+        }
+    </style>
+</head>
+<body class="dark overflow-x-hidden">
+
+    <div class="fixed top-8 right-8 z-[100] flex items-center gap-4 bg-white/10 dark:bg-black/40 backdrop-blur-xl p-2 rounded-full pl-5 border border-white/10">
+        <span class="text-[9px] uppercase tracking-[0.3em] font-bold opacity-70">Theme</span>
+        <div class="w-[55px] h-[28px] bg-slate-400 dark:bg-slate-700 rounded-full relative cursor-pointer" id="theme-btn">
+            <div class="w-[22px] h-[22px] bg-white dark:bg-neon rounded-full absolute top-[3px] left-[3px] dark:translate-x-[27px] transition-transform duration-300 flex items-center justify-center">
+                <i class="fas fa-moon text-[10px] text-black"></i>
+            </div>
+        </div>
+    </div>
+
+    <nav class="fixed left-0 top-0 h-full w-20 hidden lg:flex flex-col items-center justify-between py-10 z-50 bg-black/5 dark:bg-white/5 backdrop-blur-md border-r border-white/5">
+        <div class="flex flex-col items-center gap-2">
+            <div class="text-xl font-black tracking-tighter italic text-neon">CB</div>
+            <div id="live-clock" class="mt-4 rotate-[-90deg] origin-center whitespace-nowrap opacity-80">00:00:00</div>
+        </div>
+        <div class="flex flex-col gap-16">
+            <a href="#home" class="rotate-[-90deg] uppercase text-[10px] tracking-[0.4em] font-bold hover:text-neon transition">Home</a>
+            <a href="#about" class="rotate-[-90deg] uppercase text-[10px] tracking-[0.4em] font-bold hover:text-neon transition">Profile</a>
+            <a href="#skills" class="rotate-[-90deg] uppercase text-[10px] tracking-[0.4em] font-bold hover:text-neon transition">Skills</a>
+            <a href="#contact" class="rotate-[-90deg] uppercase text-[10px] tracking-[0.4em] font-bold hover:text-neon transition">Contact</a>
+        </div>
+        <div class="flex flex-col gap-6 text-lg opacity-40">
+            <a href="https://www.facebook.com/cristeljoy.batobalonos" target="_blank" class="hover:text-neon transition"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://github.com/mameowshiii" target="_blank" class="hover:text-neon transition"><i class="fab fa-github"></i></a>
+        </div>
+    </nav>
+
+    <main class="lg:ml-20">
+        
+        <section id="home" class="h-screen flex items-center justify-center hero-bg text-center px-6">
+            <div data-aos="fade-up">
+                <span class="text-neon border border-neon/40 px-8 py-3 rounded-full text-[10px] tracking-[0.6em] uppercase font-bold bg-black/40 mb-8 inline-block">Cristel Joy Batobalonos</span>
+                <h1 class="text-5xl md:text-9xl font-black text-white leading-none mb-10">DIGITAL <br> ARCHITECT</h1>
+                <p class="text-gray-300 max-w-2xl mx-auto mb-12 text-sm md:text-xl font-light tracking-wide">3rd Year BSIT Student &bull; Marikaban, Sta. Fe, Cebu</p>
+                <a href="#contact" class="px-12 py-5 rounded-full font-bold uppercase text-xs tracking-[0.3em] bg-neon text-black hover:shadow-[0_0_30px_#00f2ff] transition-all">Message Me</a>
+            </div>
+        </section>
+
+        <section id="about" class="px-8 lg:px-32 py-32 border-b border-white/5">
+            <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-20 items-center">
+                <div class="flex justify-center" data-aos="fade-right">
+                    <div class="profile-container group">
+                        <div class="absolute -inset-2 bg-gradient-to-r from-neon to-cyber blur opacity-20 group-hover:opacity-40 transition duration-700"></div>
+                        <img src="joyyyyyy.jpg" alt="Cristel Joy">
+                    </div>
+                </div>
+                <div data-aos="fade-left">
+                    <h2 class="text-4xl font-bold mb-10 italic">Academic <span class="text-neon">Philosophy</span></h2>
+                    <p class="text-xl opacity-90 mb-8">Currently navigating my <span class="text-neon font-bold">3rd Year</span> in BS Information Technology.</p>
+                    <p class="text-lg opacity-60 mb-10 font-light">Rooted in Marikaban, Sta. Fe, Cebu, I view technology as an art form. My approach combines programming logic with the rhythmic flow of dance and music.</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                            <p class="text-[9px] text-neon uppercase tracking-widest mb-2 font-bold">Location</p>
+                            <p class="text-sm">Marikaban, Sta. Fe, Cebu</p>
+                        </div>
+                        <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                            <p class="text-[9px] text-neon uppercase tracking-widest mb-2 font-bold">Mobile</p>
+                            <p class="text-sm font-bold">0985 133 9660</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="px-8 lg:px-32 py-32 bg-zinc-900/10 border-b border-white/5">
+            <div class="max-w-7xl mx-auto">
+                <h2 class="text-5xl font-black mb-16 text-center lg:text-left">Skills & <span class="text-cyber">Talents</span></h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="p-10 bg-white/5 border border-white/10 rounded-[2.5rem] hover:border-neon transition group" data-aos="fade-up">
+                        <i class="fas fa-terminal text-neon text-4xl mb-6"></i>
+                        <h3 class="text-xl font-bold mb-3">Programmer</h3>
+                        <p class="text-sm opacity-60">System logic and backend structures.</p>
+                    </div>
+                    <div class="p-10 bg-white/5 border border-white/10 rounded-[2.5rem] hover:border-neon transition group" data-aos="fade-up" data-aos-delay="100">
+                        <i class="fas fa-code text-neon text-4xl mb-6"></i>
+                        <h3 class="text-xl font-bold mb-3">Coding</h3>
+                        <p class="text-sm opacity-60">Modern web architectures.</p>
+                    </div>
+                    <div class="p-10 bg-white/5 border border-white/10 rounded-[2.5rem] hover:border-cyber transition group" data-aos="fade-up" data-aos-delay="200">
+                        <i class="fas fa-volleyball-ball text-cyber text-4xl mb-6"></i>
+                        <h3 class="text-xl font-bold mb-3">Volleyball</h3>
+                        <p class="text-sm opacity-60">Teamwork and discipline.</p>
+                    </div>
+                    <div class="p-10 bg-white/5 border border-white/10 rounded-[2.5rem] hover:border-neon transition group" data-aos="fade-up">
+                        <i class="fas fa-walking text-neon text-4xl mb-6"></i>
+                        <h3 class="text-xl font-bold mb-3">Dancing</h3>
+                        <p class="text-sm opacity-60">Creative choreography.</p>
+                    </div>
+                    <div class="p-10 bg-white/5 border border-white/10 rounded-[2.5rem] hover:border-cyber transition group" data-aos="fade-up">
+                        <i class="fas fa-music text-cyber text-4xl mb-6"></i>
+                        <h3 class="text-xl font-bold mb-3">Singing</h3>
+                        <p class="text-sm opacity-60">Vocal harmony and art.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="px-8 lg:px-32 py-32 bg-zinc-900/20">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-20">
+                    <h2 class="text-5xl font-black mb-6 italic">Message <span class="text-neon">Me</span></h2>
+                    <p class="opacity-50 uppercase tracking-[0.5em] text-[10px]">I'd love to hear from you</p>
+                </div>
+
+                <div class="grid lg:grid-cols-3 gap-12">
+                    <div class="lg:col-span-1 space-y-6" data-aos="fade-right">
+                        <div class="p-8 bg-white/5 border border-white/10 rounded-3xl hover:border-neon transition">
+                            <h4 class="text-neon text-[10px] mb-3 tracking-widest font-bold">Facebook</h4>
+                            <a href="https://www.facebook.com/cristeljoy.batobalonos" target="_blank" class="text-lg font-bold hover:text-cyber transition underline underline-offset-8">Cristel Joy</a>
+                        </div>
+                        <div class="p-8 bg-white/5 border border-white/10 rounded-3xl hover:border-neon transition">
+                            <h4 class="text-neon text-[10px] mb-3 tracking-widest font-bold">Call Me</h4>
+                            <p class="text-lg font-bold">0985 133 9660</p>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-2" data-aos="fade-left">
+                        <form class="space-y-6">
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <input type="text" placeholder="Full Name" class="contact-input text-sm">
+                                <input type="email" placeholder="Email Address" class="contact-input text-sm">
+                            </div>
+                            <input type="text" placeholder="Subject" class="contact-input text-sm">
+                            <textarea placeholder="Your Message" rows="6" class="contact-input text-sm resize-none"></textarea>
+                            <button type="submit" class="w-full py-6 bg-white text-black font-black uppercase tracking-[0.4em] hover:bg-neon hover:shadow-[0_0_25px_#00f2ff] transition-all rounded-2xl">
+                                Send Message Securely
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="py-40 px-8 lg:px-32 text-center border-t border-white/5">
+            <div class="max-w-4xl mx-auto relative quote-box mb-32" data-aos="fade-up">
+                <p class="text-2xl md:text-4xl italic font-light opacity-80 mb-10 leading-relaxed">
+                    "You don't have to be great to start, but you have to start to be great."
+                </p>
+                <p class="text-[11px] tracking-[0.8em] font-bold text-neon uppercase">— Zig Ziglar</p>
+            </div>
+            <p class="text-[9px] font-bold uppercase tracking-[0.4em] opacity-40">
+                © 2026 Cristel Joy Batobalonos | Marikaban, Sta. Fe, Cebu
+            </p>
+        </footer>
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        // Clock Logic
+        function updateClock() {
+            const now = new Date();
+            document.getElementById('live-clock').textContent = now.toLocaleTimeString('en-GB', { hour12: false });
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+
+        // Theme Toggle Logic
+        const themeBtn = document.getElementById('theme-btn');
+        themeBtn.addEventListener('click', () => {
+            document.documentElement.classList.toggle('dark');
+            localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+        });
+
+        if (localStorage.getItem('theme') === 'light') {
+            document.documentElement.classList.remove('dark');
+        }
+    </script>
+</body>
+</html>
